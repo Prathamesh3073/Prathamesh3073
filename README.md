@@ -4,10 +4,8 @@
 ---
 
 ### 🚀 About Me
-- 🔭 Currently working on Face Mask Detection
-- 🌱 Learning Python, SQL
-- 🎯 Looking for MNC opportunities
-- 💻 Building real-world projects
+Python developer focused on backend development and databases.  
+Building projects and improving consistently.
 
 ---
 
